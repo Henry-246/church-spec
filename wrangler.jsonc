@@ -20,7 +20,7 @@
 	// Non-secret settings. Public NEXT_PUBLIC_* values are baked in at build time
 	// from .env / .dev.vars, see README.
 	"vars": {
-		"SMS_DRY_RUN": "true"
+		"SMS_DRY_RUN": "false"
 	},
 	"observability": { "enabled": true }
 }
